@@ -1,0 +1,131 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentgym"
+version = "0.2.0"
+description = "AgentGym: reinforcement learning environments and tooling for LLM-based agents."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+authors = [
+    {name = "AgentGym Team"},
+]
+dependencies = [
+    "torch>=2.0.0",
+    "transformers>=4.35.2",
+    "trl>=0.8.6",
+    "scipy>=1.11.4",
+    "accelerate>=0.23.0",
+    "jsonlines>=4.0.0",
+    "wandb>=0.16.4",
+    "tensorboard>=2.17.1",
+    "torch-tb-profiler>=0.4.3",
+    "deepspeed>0.15.0",
+    "openai",
+]
+
+[project.optional-dependencies]
+alfworld = [
+    "alfworld==0.3.3",
+    "opencv-python-headless",
+    "gym",
+    "fastapi",
+    "uvicorn",
+]
+babyai = [
+    "fastapi",
+    "uvicorn",
+    "gym",
+    "gymnasium<1.0.0",
+    "matplotlib",
+    "minigrid<2.5.0",
+]
+lmrlgym = [
+    "fastapi",
+    "uvicorn",
+]
+sciworld = [
+    "fastapi",
+    "uvicorn",
+    "scienceworld",
+]
+searchqa = [
+    "tensordict==0.5.0",
+    "fastapi",
+    "uvicorn[standard]",
+]
+sqlgym = [
+    "sqlgym==0.1.2",
+    "fastapi",
+    "uvicorn",
+]
+textcraft = [
+    "fastapi",
+    "uvicorn",
+    "gymnasium",
+    "transformers",
+]
+tool = [
+    "fastapi==0.103.2",
+    "uvicorn[standard]",
+    "gymnasium",
+    "gym==0.24.0",
+    "gspread==5.12.3",
+    "jsonlines",
+    "pandas==1.4.2",
+    "requests==2.27.1",
+    "requests_mock",
+    "typing_extensions==4.5.0",
+    "typing-inspect==0.8.0",
+]
+webarena = [
+    "uvicorn",
+    "quart",
+    "quart_cors",
+]
+webshop = [
+    "fastapi==0.103.2",
+    "uvicorn[standard]",
+    "python-Levenshtein",
+]
+
+[project.urls]
+Homepage = "https://agentgym.github.io/"
+Repository = "https://github.com/WooooDyy/AgentGym"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = [
+    ".",
+    "agentenv-alfworld",
+    "agentenv-babyai",
+    "agentenv-lmrlgym",
+    "agentenv-sciworld",
+    "agentenv-searchqa",
+    "agentenv-sqlgym",
+    "agentenv-textcraft",
+    "agentenv-tool",
+    "agentenv-tool/Toolusage/toolusage",
+    "agentenv-webarena",
+    "agentenv-webshop",
+]
+include = [
+    "agentgym",
+    "agentgym.*",
+    "agentenv",
+    "agentenv.*",
+    "agentenv_*",
+    "agentenv_*.*",
+    "environment",
+    "environment.*",
+    "common",
+    "common.*",
+    "prompts",
+    "prompts.*",
+    "utils",
+    "utils.*",
+]

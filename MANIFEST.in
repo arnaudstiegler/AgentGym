@@ -1,0 +1,38 @@
+include README.md
+include LICENSE
+
+#graft environment resources that live outside Python package directories
+graft agentenv-alfworld/configs
+graft agentenv-webshop/webshop
+graft agentenv-tool/Toolusage
+
+graft agentenv-alfworld/agentenv_alfworld
+
+graft agentenv-babyai/agentenv_babyai
+
+graft agentenv-lmrlgym/agentenv_lmrlgym
+graft agentenv-lmrlgym/lmrlgym
+
+graft agentenv-sciworld/agentenv_sciworld
+
+graft agentenv-searchqa/agentenv_searchqa
+
+
+graft agentenv-sqlgym/agentenv_sqlgym
+
+graft agentenv-textcraft/agentenv_textcraft
+
+graft agentenv-webarena/agentenv_webarena
+
+graft agentenv-webshop/agentenv_webshop
+
+#graft tool environments
+
+graft agentenv-tool/agentenv_academia
+graft agentenv-tool/agentenv_movie
+graft agentenv-tool/agentenv_sheet
+graft agentenv-tool/agentenv_todo
+graft agentenv-tool/agentenv_weather
+
+# prune caches
+prune **/__pycache__

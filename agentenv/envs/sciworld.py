@@ -5,7 +5,7 @@ from typing import Any, Mapping
 import requests
 from requests.exceptions import RequestException
 
-from agentenv.controller import (
+from ..controller import (
     BaseAdapter,
     BaseEnvClient,
     BaseTask,
@@ -14,7 +14,7 @@ from agentenv.controller import (
     format_function_call_prompt,
     parse_python_code_comments,
 )
-from agentenv.controller.types import (
+from ..controller.types import (
     ActionFormat,
     ActionWithTought,
     ConversationMessage,

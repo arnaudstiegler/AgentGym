@@ -5,7 +5,7 @@ import re
 import requests
 from requests.exceptions import RequestException
 
-from agentenv.controller import (
+from ..controller import (
     BaseAdapter,
     BaseEnvClient,
     BaseTask,
@@ -14,15 +14,15 @@ from agentenv.controller import (
     format_function_call_prompt,
     parse_python_code_comments,
 )
-from agentenv.controller.types import (
+from ..controller.types import (
     ActionFormat,
     ActionWithTought,
     ConversationMessage,
     StepOutput,
 )
 
-from agentenv.controller import BaseEnvClient, BaseTask
-from agentenv.controller.types import ConversationMessage, StepOutput
+from ..controller import BaseEnvClient, BaseTask
+from ..controller.types import ConversationMessage, StepOutput
 
 
 ALFWORLD_FUNCTION_DESCRIPTION = [

@@ -3,8 +3,8 @@ from typing import Any, Dict, Mapping
 import requests
 from requests.exceptions import RequestException
 
-from agentenv.controller import BaseEnvClient, BaseTask
-from agentenv.controller.types import ConversationMessage, StepOutput
+from ..controller import BaseEnvClient, BaseTask
+from ..controller.types import ConversationMessage, StepOutput
 
 
 class AcademiaEnvClient(BaseEnvClient):

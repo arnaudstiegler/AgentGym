@@ -2,8 +2,8 @@ from typing import Any, Mapping, Dict, List, Optional
 
 import requests
 from requests.exceptions import RequestException
-from agentenv.controller import BaseEnvClient, BaseTask
-from agentenv.controller.types import ConversationMessage, StepOutput
+from ..controller import BaseEnvClient, BaseTask
+from ..controller.types import ConversationMessage, StepOutput
 
 class SearchQAEnvClient(BaseEnvClient):
     conversation_start = (
